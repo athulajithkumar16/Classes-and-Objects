@@ -1,0 +1,9 @@
+1.Design a Vehicle Management System
+Question:
+Design an OOP-based system with:
+
+A base class Vehicle with attributes like make, model, and methods like start(), stop().
+
+Subclasses like Car, Truck, Motorcycle that override or extend functionality.
+
+Demonstrate polymorphism using a function that takes a list of vehicles and calls start() and stop().

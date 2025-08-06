@@ -1,0 +1,10 @@
+2.Plugin System using Inheritance
+Question:
+Create a base class Plugin with a method execute().
+Create subclasses like PrintPlugin, SavePlugin, EmailPlugin, each overriding execute().
+
+Use a manager class to:
+
+Load plugins dynamically
+
+Call execute() polymorphically
